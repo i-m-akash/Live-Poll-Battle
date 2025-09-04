@@ -1,0 +1,111 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 20px;
+  background-color: #f4f7f6;
+  color: #333;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start; 
+  min-height: 100vh;
+}
+
+.container {
+  width: 100%;
+  max-width: 600px; 
+  margin-top: 50px;
+}
+
+h1 {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 30px;
+  font-size: 2.5em;
+  font-weight: 700;
+}
+
+/* Card Styling */
+.card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 25px; 
+}
+
+/* Form Elements */
+label {
+  font-size: 1.1em;
+  color: #555;
+  display: flex;
+  flex-direction: column;
+  gap: 8px; 
+}
+
+input[type="text"],
+input[type="number"],
+input:not([type="button"]):not([type="submit"]):not([type="reset"]) { 
+  width: calc(100% - 20px); 
+  padding: 12px 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1em;
+  color: #333;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.25);
+  outline: none; 
+}
+
+/* Button Styling */
+button {
+  background-color: #007bff; 
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.05em;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+  flex-shrink: 0; 
+}
+
+button:hover {
+  background-color: #0056b3; 
+  transform: translateY(-1px); 
+}
+
+button:active {
+  transform: translateY(0); 
+}
+
+/* Actions Section */
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 15px; 
+}
+
+.join-inline {
+  display: flex;
+  gap: 10px; 
+  align-items: stretch; 
+}
+
+.join-inline input {
+  flex-grow: 1; 
+  width: auto; 
+}
+
+
+.hint {
+  font-size: 0.9em;
+  color: #777;
+  text-align: center;
+  margin-top: 15px; 
+}
